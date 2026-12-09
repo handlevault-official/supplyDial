@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="mtitle mdesc">
+  <title id="mtitle">supplydial — Four Supply Chain Workflow Modes</title>
+  <desc>Overview diagram of the four pacing modes: Demand and Stock Check, Dispatch and Transit Window, Receiving and QC Buffer, and Fulfillment Target.</desc>
+  <rect width="960" height="320" rx="20" fill="#f8fafc"/>
+  <rect x="1.5" y="1.5" width="957" height="317" rx="18.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="32" y="38" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="800" fill="#0f172a">Four Supply Chain Pacing Modes &amp; 8 Operational Profiles</text>
+  <text x="32" y="58" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12" fill="#475569">Each mode computes 4 date checkpoints from your anchor date + live buffer offset (-7d to +14d)</text>
+
+  <!-- Mode 1 -->
+  <g transform="translate(32, 80)">
+    <rect width="214" height="210" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.5"/>
+    <rect x="14" y="14" width="186" height="26" rx="13" fill="#dbeafe"/>
+    <text x="107" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="800" fill="#1d4ed8">📊 01 Demand &amp; Stock</text>
+    <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Profiles: 14d Replenish · 30d Peak</text>
+    <text x="16" y="78" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="10.5" fill="#475569">Default Anchor: Today +7d</text>
+    <line x1="16" y1="90" x2="198" y2="90" stroke="#e2e8f0"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#334155">
+      <text x="16" y="112">📈 Demand &amp; Velocity (-7d)</text>
+      <text x="16" y="136">🏷️ Stock &amp; ROP Audit (-4d)</text>
+      <text x="16" y="160">📊 Stock Lock &amp; PO (0d)</text>
+      <text x="16" y="184">📋 Slot &amp; Carrier Hold (+2d)</text>
+    </g>
+  </g>
+
+  <!-- Mode 2 -->
+  <g transform="translate(260, 80)">
+    <rect width="214" height="210" rx="16" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5"/>
+    <rect x="14" y="14" width="186" height="26" rx="13" fill="#ccfbf1"/>
+    <text x="107" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="800" fill="#0f766e">🚚 02 Dispatch &amp; Transit</text>
+    <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Profiles: Domestic · Freight / Port</text>
+    <text x="16" y="78" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="10.5" fill="#475569">Default Anchor: Today +10d</text>
+    <line x1="16" y1="90" x2="198" y2="90" stroke="#e2e8f0"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#334155">
+      <text x="16" y="112">🚚 Dispatch Release (-7d / -14d)</text>
+      <text x="16" y="136">🛣️ Mid-Transit Check (-5d / -9d)</text>
+      <text x="16" y="160">📍 Arrival &amp; Dock Prep (-2d / -4d)</text>
+      <text x="16" y="184">🏁 Transit Target (0d)</text>
+    </g>
+  </g>
+
+  <!-- Mode 3 -->
+  <g transform="translate(488, 80)">
+    <rect width="214" height="210" rx="16" fill="#ffffff" stroke="#fde68a" stroke-width="1.5"/>
+    <rect x="14" y="14" width="186" height="26" rx="13" fill="#fef3c7"/>
+    <text x="107" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="800" fill="#b45309">📥 03 Receiving &amp; QC</text>
+    <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" fill="#1c1917">Profiles: Standard QC · Lot &amp; Spec</text>
+    <text x="16" y="78" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="10.5" fill="#57534e">Default Anchor: Today +5d</text>
+    <line x1="16" y1="90" x2="198" y2="90" stroke="#e7e5e4"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#44403c">
+      <text x="16" y="112">🚛 Unload &amp; Blind Tally (-3d)</text>
+      <text x="16" y="136">🔬 QC &amp; Variance Log (-2d)</text>
+      <text x="16" y="160">🛡️ QC Buffer Close (0d)</text>
+      <text x="16" y="184">🗄️ Put-Away &amp; Bins (+1d / +2d)</text>
+    </g>
+  </g>
+
+  <!-- Mode 4 -->
+  <g transform="translate(716, 80)">
+    <rect width="212" height="210" rx="16" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.5"/>
+    <rect x="14" y="14" width="184" height="26" rx="13" fill="#dcfce7"/>
+    <text x="106" y="31" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="800" fill="#166534">🎯 04 Fulfillment Target</text>
+    <text x="16" y="60" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" font-weight="700" fill="#052e16">Profiles: Wave Pick · SLA Batch</text>
+    <text x="16" y="78" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="10.5" fill="#3f6212">Default Anchor: Today +4d</text>
+    <line x1="16" y1="90" x2="196" y2="90" stroke="#dcfce7"/>
+    <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11" fill="#14532d">
+      <text x="16" y="112">🗂️ Wave &amp; Commit (-3d / -4d)</text>
+      <text x="16" y="136">📦 Pick, Pack &amp; QA (-2d)</text>
+      <text x="16" y="160">🏷️ Labels &amp; Manifest (-1d)</text>
+      <text x="16" y="184">🎯 Fulfillment Target (0d)</text>
+    </g>
+  </g>
+</svg>
